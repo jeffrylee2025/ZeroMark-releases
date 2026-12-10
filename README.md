@@ -4,19 +4,19 @@
 
 <h1 align="center">ZeroMark</h1>
 
-<p align="center"><b>把 Markdown 打开就是排好版、带图表的页面。</b><br>macOS 上的 Markdown 阅读和编辑工具。</p>
+<p align="center"><b>把 Markdown 打开就是排好版、带图表的页面。</b><br>macOS 上的 Markdown 阅读与编辑工具，阅读免费。</p>
 
 <p align="center">
-  <a href="https://github.com/jeffrylee2025/ZeroMark-releases/releases/latest"><img src="https://img.shields.io/badge/下载-macOS%20版-b5513f?style=for-the-badge&logo=apple&logoColor=white" alt="下载 macOS 版"></a>
+  <a href="https://github.com/jeffrylee2025/ZeroMark-releases/releases/latest"><img src="https://img.shields.io/badge/下载-免费版-b5513f?style=for-the-badge&logo=apple&logoColor=white" alt="下载免费版"></a>
 </p>
 
-<p align="center">macOS 15+ · Apple 芯片 · 免费 · 不联网</p>
+<p align="center">macOS 15+ · Apple 芯片 · 阅读免费 · 不上传数据</p>
 
 <p align="center">中文 | <a href="README.en.md">English</a></p>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="docs/images/hero-light.png">
-  <img src="docs/images/hero-dark.png" alt="ZeroMark 网页视图：一份运营复盘自动排成卡片、指标表和图表">
+  <img src="docs/images/hero-dark.png" alt="ZeroMark 阅读视图：一份运营复盘自动排成卡片、指标表和图表">
 </picture>
 
 ## 为什么做它
@@ -27,32 +27,55 @@
 
 **ZeroMark 的做法**：双击 .md，不改一个字，看到的就是排好版的页面。
 
-## 特色功能
+## 免费版：一个完整的阅读器
 
-### 网页视图：汇报类文档自动排版
+### 阅读：排好版，或者原样
 
-章节、要点、表格自动排成卡片和分节，带目录。编号用原文写的，不改写。
+章节、要点、表格自动排成卡片和分节，带目录，编号用原文写的，不改写。想读干净的长文，右上角一键切到「原样」。同一份文件，两种看法随时换。
 
-<img src="docs/images/feature-web.png" width="860" alt="网页视图">
+<img src="docs/images/feature-web.png" width="860" alt="阅读视图：组件排版（免费版）">
 
 ### 五种图表直接画出来
 
-Mermaid、ECharts、Graphviz、Vega-Lite、Markmap 思维导图。单击图表后可以滚轮缩放、拖动。画不出来的内容显示原文，不丢东西。
+Mermaid、ECharts、Graphviz、Vega-Lite、Markmap 思维导图。单击图表后可以滚轮缩放、拖动。画不出来的内容显示原文，不丢东西。（免费版）
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="docs/images/feature-diagrams-light.png">
-  <img src="docs/images/feature-diagrams-dark.png" alt="五种图表">
+  <img src="docs/images/feature-diagrams-dark.png" alt="五种图表（免费版）">
 </picture>
 
-### 编辑：左边改原文，右边实时预览
+## 专业版：能改，也能存
 
-⌘S 保存。文件在别处改过会提示，不会覆盖。
+### 编辑：一整片编辑面
 
-<img src="docs/images/feature-edit.png" width="860" alt="编辑视图">
+正文直接改，没有「点开某块才出现文本框」的层级，也没有编辑态与非编辑态。选中文字浮出格式工具栏；文件头、脚注定义这类编辑器不认识的原文，点一下就切到源码面板去改。
 
-### 还有
+<img src="docs/images/feature-edit.png" width="860" alt="编辑面（专业版）">
 
-- **四种视图**：网页、阅读（长文排版）、源码、编辑，⌘1–⌘4 切换。
+### 三块面板，同一份草稿
+
+编辑面、源码、分屏（左边写、右边对照原文）随时切换，在哪块改都是同一个文件。⌘S 保存，文件在别处改过会提示，不会覆盖。
+
+<img src="docs/images/feature-edit-split.png" width="860" alt="分屏：左边编辑面，右边只读源码（专业版）">
+
+> 专业版单独分发：目前不公开下载，也没有购买入口，准备好之后在这里公布。免费版安装包里不含编辑器代码——不是把按钮藏起来，是编辑器整块不在包里。
+
+## 版本对比
+
+| | 免费版 | 专业版 |
+|---|---|---|
+| 阅读：组件排版、目录 | ✓ | ✓ |
+| 阅读：原样长文 | ✓ | ✓ |
+| 五种图表、图表缩放 | ✓ | ✓ |
+| 深色 / 浅色、标签页、文档缩放 | ✓ | ✓ |
+| 编辑面（所见即所得） | — | ✓ |
+| 源码编辑与保存 | — | ✓ |
+| 分屏对照 | — | ✓ |
+| 价格 | 免费 | 另行公布 |
+
+## 还有
+
+- **两个视图**：阅读和编辑，⌘1 / ⌘2 切换。
 - **深色、浅色**：默认跟随系统，也可以在「显示 → 外观」或右上角 ☀/☾ 切换。
 - **公式、表格、脚注、提示框、任务列表**等常见写法都支持。
 - **标签页**：多个文件开在同一窗口里。
@@ -60,6 +83,8 @@ Mermaid、ECharts、Graphviz、Vega-Lite、Markmap 思维导图。单击图表�
 - **图片和链接**：显示文档旁边的本地图片；md 链接开成新标签页，网址用默认浏览器打开。
 
 ## 下载安装
+
+下载的是免费版。专业版单独分发，目前不公开下载。
 
 1. 到 [Releases](../../releases/latest) 下载 **ZeroMark-x.y.z.dmg**（推荐）或 `.zip`。
 2. 打开 dmg，把 **ZeroMark** 拖到旁边的「Applications」文件夹；或者解压 zip，把 ZeroMark.app 拖进「应用程序」。
@@ -73,9 +98,21 @@ Mermaid、ECharts、Graphviz、Vega-Lite、Markmap 思维导图。单击图表�
 ## 常见问题
 
 <details>
+<summary>免费版和专业版有什么区别？</summary>
+
+免费版是完整的阅读器：组件 / 原样两种渲染、五种图表、主题、缩放、标签页。专业版在此基础上加编辑：编辑面、源码、分屏，以及保存。
+</details>
+
+<details>
+<summary>专业版什么时候出、多少钱？</summary>
+
+专业版单独分发，价格和购买方式确定后会在这里公布。
+</details>
+
+<details>
 <summary>为什么第一次打开会被系统拦下？</summary>
 
-ZeroMark 是个人开发的免费工具，还没有 Apple 的付费开发者签名和公证，所以系统第一次会拦一下。按上面第 3 步操作一次就行。
+ZeroMark 是个人开发的工具，还没有 Apple 的付费开发者签名和公证，所以系统第一次会拦一下。按上面第 3 步操作一次就行。
 </details>
 
 <details>
@@ -87,13 +124,13 @@ ZeroMark 是个人开发的免费工具，还没有 Apple 的付费开发者签�
 <details>
 <summary>收费吗？</summary>
 
-免费使用。用到的开源组件及其许可见安装包里的「第三方许可.md」，App 里也可以从「ZeroMark → 第三方许可」打开。
+免费版免费使用。用到的开源组件及其许可见安装包里的「第三方许可.md」，App 里也可以从「ZeroMark → 第三方许可」打开。
 </details>
 
 <details>
 <summary>会上传我的文档吗？</summary>
 
-不会。ZeroMark 不联网，不收集、不上传任何数据，文档只在你的 Mac 上读写。
+不会。ZeroMark 不收集、不上传任何数据，文档只在你的 Mac 上读写。唯一会联网的是显示文档里引用的远程图片（`https://…` 地址），和浏览器打开网页里的图片一样，只下载、不上传。
 </details>
 
 <details>
@@ -102,7 +139,7 @@ ZeroMark 是个人开发的免费工具，还没有 Apple 的付费开发者签�
 每个版本附有 `.sha256` 文件。在终端里运行：
 
 ```bash
-shasum -a 256 ZeroMark-1.0.0.dmg
+shasum -a 256 ZeroMark-1.1.0.dmg
 ```
 
 输出应和 `.sha256` 文件里的值一致。
