@@ -82,6 +82,23 @@ Mermaid、ECharts、Graphviz、Vega-Lite、Markmap 思维导图。单击图表�
 - **文档缩放**：⌘+ / ⌘− / ⌘0，和 Safari 一样；每个文件记住自己的比例。
 - **图片和链接**：显示文档旁边的本地图片；md 链接开成新标签页，网址用默认浏览器打开。
 
+## 让 AI 写出 ZeroMark 能排版的文档（zeromark-docs skill）
+
+很多 md 是 AI 对话生成的，常把架构图、流程图画成字符拼的框，把表格写进代码块用空格对齐——ZeroMark 只能当一整块等宽文字显示。[`skills/zeromark-docs`](skills/zeromark-docs) 是一份给各类 Agent 工具用的写作规范，装上后 AI 会改用 ZeroMark 认得的写法：
+
+- **图用代码块**：架构、流程、时序、ER、甘特用 `mermaid`，依赖图用 `dot`，数据图用 `echarts` / `vega-lite`，思维导图用 `markmap`，打开就是可缩放的矢量图；
+- **表用标准 Markdown 表格**：能排序、筛选、拖列宽，数字右对齐；
+- **结构写法**：编号章节、论点句、能力树、分层图、机制卡片，会自动排成组件。
+
+**怎么用**：
+
+1. 下载 [zeromark-docs.zip](skills/zeromark-docs.zip) 并解压（或直接进 [skills/zeromark-docs](skills/zeromark-docs) 目录取文件）；
+2. Claude Code：`cp -R zeromark-docs ~/.claude/skills/`，之后让它写文档会自动用上；
+3. Codex、Cursor、Gemini CLI 等：在项目的 `AGENTS.md` 里加一句「写文档前先读 skills/zeromark-docs/SKILL.md」；
+4. 只能贴提示词的工具（网页对话、自定义 GPT）：把目录里的 `all-in-one.md` 全文贴进系统提示。
+
+各工具的详细步骤见 [skills/zeromark-docs/README.md](skills/zeromark-docs/README.md)。
+
 ## 下载安装
 
 下载的是免费版。专业版单独分发，目前不公开下载。
